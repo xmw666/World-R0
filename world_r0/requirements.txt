@@ -1,0 +1,9 @@
+# Core runtime for World-R0 encoder inference
+# Aligned with conda env: ../conda_env/vrae (torch 2.5.1+cu121)
+torch>=2.1
+einops>=0.7
+numpy>=1.23
+timm>=0.9
+
+# Optional: download checkpoints from Hugging Face
+huggingface_hub>=0.20
