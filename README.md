@@ -40,7 +40,7 @@ World-R0/
 - [x] World-R0 Encoder weights (`tubelet2` / `tubelet4` EMA) and inference scripts under `world_r0/`
 - [x] World-R0 Encoder training code (`world_r0/train/`, dual-teacher distill)
 - [ ] Video reconstruction & generation: weights, training and inference scripts
-- [ ] Action model scaffold: 2-stage train + win9 infer under `action_generation/`
+- [ ] Action model scaffold: 2-stage train + infer under `action_generation/`
 - [ ] 3DGS generation scaffold under `3dgs_generation/`
 
 
