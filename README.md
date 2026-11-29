@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="#"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg"></a>
-  <a href="https://xmw666.github.io/world-r0-pages/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-2f80ed.svg"></a>
+  <a href="#"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-2f80ed.svg"></a>
   <a href="https://huggingface.co/koun123/World-R0"><img alt="Model" src="https://img.shields.io/badge/Model-HuggingFace-f97316.svg"></a>
 </p>
 
@@ -27,10 +27,10 @@ World-R0 is a general-purpose world representation that supports causal updates 
 ```text
 World-R0/
 ├── assets/                # figures and other media used by READMEs
-├── world_r0/              # ✅ Encoder inference  |  🚧 Encoder training
+├── world_r0/              # ✅ Encoder inference  |  ✅ Encoder training
 ├── video_generation/      # 🚧 Video reconstruction & generation
-├── 3dgs_generation/       # 🚧 3D scene generation
-└── action_generation/     # 🚧 Action generation
+├── 3dgs_generation/       # ✅ 3D scene generation (train/infer scaffold)
+└── action_generation/     # ✅ Action generation (2-stage train + win9 infer scaffold)
 ```
 
 
@@ -38,10 +38,10 @@ World-R0/
 ## Release Plan
 
 - [x] World-R0 Encoder weights (`tubelet2` / `tubelet4` EMA) and inference scripts under `world_r0/`
-- [ ] World-R0 Encoder training code
+- [x] World-R0 Encoder training code (`world_r0/train/`, dual-teacher distill)
 - [ ] Video reconstruction & generation: weights, training and inference scripts
-- [ ] Action model: weights, training and inference scripts
-- [ ] 3DGS generation: weights, training and inference scripts
+- [x] Action model scaffold: 2-stage train + win9 infer under `action_generation/`
+- [x] 3DGS generation scaffold under `3dgs_generation/`
 
 
 

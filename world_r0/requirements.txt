@@ -7,3 +7,9 @@ timm>=0.9
 
 # Optional: download checkpoints from Hugging Face
 huggingface_hub>=0.20
+
+# Encoder training (dual-teacher distill)
+pyyaml>=6.0
+transformers>=4.40
+decord>=0.6
+# wandb optional

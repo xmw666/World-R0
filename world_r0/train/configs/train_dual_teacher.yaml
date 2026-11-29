@@ -1,0 +1,82 @@
+# Dual-teacher distill (ViT-G-K7 + DINOv3-H-K7) — algorithm-aligned open config.
+# Override weight paths and data.video_root before launching.
+
+model:
+  image_height: 256
+  image_width: 256
+  patch_size: 16
+  tubelet_size: 2
+  num_frames_padded: 16
+  frame_causal: true
+  ignore_padded_tubelet: false
+  n_output_distillation: 1
+  shared_pred_dim: 1024
+  load_pretrained: true
+  vjepa21_weights: /path/to/vjepa2_1_vitl_dist_vitG_384.pt
+
+  jepa_teacher:
+    weights_path: /path/to/vjepa2_1_vitg_384.pt
+    dtype: bf16
+    k7_layers: [21, 25, 29, 33, 35, 37, 39]
+
+  dino_teacher:
+    ckpt_path: /path/to/facebook--dinov3-vith16plus-pretrain-lvd1689m
+    dtype: bf16
+    frame_batch: 16
+    k7_layers: [19, 21, 23, 25, 27, 29, 31]
+
+data:
+  video_root: /path/to/mp4_folder
+  index_path: null
+  image_height: 256
+  image_width: 256
+  num_frames: 16
+  frame_stride: 1
+
+training:
+  seed: 3407
+  batch_size_per_gpu: 8
+  num_workers: 6
+  use_amp: true
+  amp_dtype: bf16
+  use_activation_checkpointing: true
+  ddp_find_unused_parameters: true
+
+  lr: 0.0006
+  warmup: 8000
+  weight_decay: 0.05
+  beta1: 0.9
+  beta2: 0.95
+  grad_clip_norm: 5.0
+  train_steps: 200000
+  checkpoint_every: 5000
+  print_every: 10
+  checkpoint_dir: ./world_r0_train_ckpts/train_dual_teacher
+
+  mask_cfgs:
+    - aspect_ratio: [0.75, 1.5]
+      num_blocks: 8
+      spatial_scale: [0.15, 0.15]
+      temporal_scale: [1.0, 1.0]
+    - aspect_ratio: [0.75, 1.5]
+      num_blocks: 2
+      spatial_scale: [0.7, 0.7]
+      temporal_scale: [1.0, 1.0]
+
+  predict_all: true
+  lambda_jepa: 1.0
+  lambda_dino: 0.5
+  lambda_context: 0.5
+  lambda_warmup_start: 2000
+  lambda_warmup_end: 8000
+  lambda_context_floor: 0.05
+  weight_distance_loss: true
+  loss_exp: 1.0
+  normalize_predictor: false
+
+  pred_depth: 12
+  pred_embed_dim: 384
+  pred_num_heads: 12
+
+  ema_momentum_start: 0.99925
+  ema_momentum_end: 0.99925
