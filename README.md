@@ -29,8 +29,8 @@ World-R0/
 ├── assets/                # figures and other media used by READMEs
 ├── world_r0/              # ✅ Encoder inference  |  ✅ Encoder training
 ├── video_generation/      # 🚧 Video reconstruction & generation
-├── 3dgs_generation/       # ✅ 3D scene generation (train/infer scaffold)
-└── action_generation/     # ✅ Action generation (2-stage train + win9 infer scaffold)
+├── 3dgs_generation/       # 🚧 3D scene generation 
+└── action_generation/     # 🚧 Action generation 
 ```
 
 
@@ -40,8 +40,8 @@ World-R0/
 - [x] World-R0 Encoder weights (`tubelet2` / `tubelet4` EMA) and inference scripts under `world_r0/`
 - [x] World-R0 Encoder training code (`world_r0/train/`, dual-teacher distill)
 - [ ] Video reconstruction & generation: weights, training and inference scripts
-- [x] Action model scaffold: 2-stage train + win9 infer under `action_generation/`
-- [x] 3DGS generation scaffold under `3dgs_generation/`
+- [ ] Action model scaffold: 2-stage train + win9 infer under `action_generation/`
+- [ ] 3DGS generation scaffold under `3dgs_generation/`
 
 
 
