@@ -94,14 +94,11 @@ Input layout: `[B, T, 3, H, W]` with `T=16`, `H=W=256`, values in `[0, 1]` (Imag
 ## Citation
 
 ```bibtex
-@misc{world-r0,
+@article{world-r0,
   title={World-R0: A Unified Representation for World Modeling},
   author={Yifeng Shi and Mingwei Xing and Xinliang Wang and Jinrang Jia and Zhenjia Li},
-  year={2026},
-  eprint={2611.37003},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2611.37003}
+  journal={arXiv preprint arXiv:2611.37003},
+  year={2026}
 }
 ```
 
