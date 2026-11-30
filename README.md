@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="#"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg"></a>
-  <a href="#"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-2f80ed.svg"></a>
+  <a href="https://github.com/xmw666/world-r0-pages"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-2f80ed.svg"></a>
   <a href="https://huggingface.co/koun123/World-R0"><img alt="Model" src="https://img.shields.io/badge/Model-HuggingFace-f97316.svg"></a>
 </p>
 
