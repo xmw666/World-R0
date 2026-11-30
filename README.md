@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg"></a>
+  <a href="https://arxiv.org/abs/2611.37003"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2611.37003-b31b1b.svg"></a>
   <a href="https://xmw666.github.io/world-r0-pages/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-2f80ed.svg"></a>
   <a href="https://huggingface.co/koun123/World-R0"><img alt="Model" src="https://img.shields.io/badge/Model-HuggingFace-f97316.svg"></a>
 </p>
@@ -94,7 +94,15 @@ Input layout: `[B, T, 3, H, W]` with `T=16`, `H=W=256`, values in `[0, 1]` (Imag
 ## Citation
 
 ```bibtex
-% TODO: add World-R0 citation when available
+@misc{shi2026worldr0unifiedrepresentationworld,
+  title={World-R0: A Unified Representation for World Modeling},
+  author={Yifeng Shi and Mingwei Xing and Xinliang Wang and Jinrang Jia and Zhenjia Li},
+  year={2026},
+  eprint={2611.37003},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2611.37003}
+}
 ```
 
 
