@@ -94,7 +94,7 @@ Input layout: `[B, T, 3, H, W]` with `T=16`, `H=W=256`, values in `[0, 1]` (Imag
 ## Citation
 
 ```bibtex
-@misc{shi2026worldr0unifiedrepresentationworld,
+@misc{world-r0,
   title={World-R0: A Unified Representation for World Modeling},
   author={Yifeng Shi and Mingwei Xing and Xinliang Wang and Jinrang Jia and Zhenjia Li},
   year={2026},
